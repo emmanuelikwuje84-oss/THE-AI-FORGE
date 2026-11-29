@@ -3,7 +3,7 @@
      Repo: https://github.com/rohitg00/ai-engineering-from-scratch -->
 
 ## Mission
-I am learning AI engineering to train an AI model.
+I am learning AI engineering to turn data, models,and code into tools that learn,adapt, and make life easier.
 
 ## Placement
 - Date: 2026-11-29
