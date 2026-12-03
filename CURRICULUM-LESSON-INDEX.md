@@ -7,7 +7,7 @@ Snapshot copied on 2026-12-03 for personal study planning. The upstream reposito
 
 > **Upstream curriculum lesson index — reference snapshot**
 >
-> This file preserves the upstream lesson order, individual lesson titles, and per-lesson time estimates so the AI Forge journey can be followed sequentially. It is a reference copy, not original course content authored by this repository. Follow each lesson's linked documentation and code in the upstream repository.
+> This file preserves the upstream lesson order, individual lesson titles, and per-lesson time estimates. It is a reference catalogue, not the teaching guide. For locally readable subject coverage, topic explanations, practical builds, and evidence requirements across all 20 phases, read [AI-ENGINEERING-CURRICULUM.md](AI-ENGINEERING-CURRICULUM.md). Follow this index alongside the [sequential roadmap](AI-ENGINEERING-JOURNEY.md).
 >
 > **Count and time caveat:** The upstream README advertises 542 lessons, while its ROADMAP footer currently reports 523 lessons and approximately 1,081 hours; the ROADMAP header also states a different total. This snapshot preserves the upstream entries and estimates without treating those conflicting totals as reconciled. Use the per-lesson estimates as guidance and record your actual time in the personal journal.
 
