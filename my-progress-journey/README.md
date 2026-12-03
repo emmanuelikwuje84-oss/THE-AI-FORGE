@@ -1,26 +1,32 @@
 # My AI Engineering Journey
 
-This folder is my personal progress journal for the AI Engineering from Scratch curriculum. It records phase status, study time, session notes, and milestones as I work toward training an AI model.
+This is the personal progress journal for my AI Engineering from Scratch study path. It records actual study time, phase status, session notes, and milestones. It is a record of work completed—not a claim that planned lessons have already been finished.
 
-The course tutor's lesson-by-lesson state remains in the root [`LEARNING.md`](../LEARNING.md). This journal complements that file with a readable overview of my progress.
+## The complete learning roadmap
+
+The full ordered curriculum, phase outcomes, sequential milestones, lesson routine, and evidence requirements are documented in the [AI Engineering Journey roadmap](../AI-ENGINEERING-JOURNEY.md).
+
+The roadmap follows the 20 phases in the [upstream AI Engineering from Scratch curriculum](https://github.com/rohitg00/ai-engineering-from-scratch). Study the original lessons in their listed order. This journal records personal progress; the course tutor's lesson-by-lesson state remains in the root [LEARNING.md](../LEARNING.md).
 
 ## Journey overview
 
 | Measure | Current status |
 |---------|----------------|
-| Goal | Learn AI engineering to train an AI model |
+| Goal | Develop end-to-end AI engineering capability: foundations, model development, LLM systems, agents, evaluation, and production |
 | Placement score | 2/10 |
-| Planned pace | About 60 hours per week |
+| Placement entry point | Phase 1 — Math Foundations |
+| Planned pace | About 60 hours per week (initial plan; adjust to a sustainable schedule) |
 | Current phase | Phase 0 — Setup & Tooling |
-| Current lesson | Not started |
+| Current lesson | Not started / confirm in LEARNING.md before each session |
 | Phases completed | 0 of 20 |
 | Study time recorded | 0 hours |
-| Estimated curriculum time | About 1,170 hours |
-| Last updated | 2026-11-29 |
+| Last updated | 2026-12-03 |
+
+**Progress note:** The placement result identifies Math Foundations as the assessed entry point, while the course sequence still includes Phase 0 as the setup and tooling prerequisite. Complete or verify the setup preflight first, then continue in the curriculum's sequential order.
 
 ## Phase tracker
 
-All phases, including Phase 0 and Phase 1, are part of this journey. The estimates follow the curriculum roadmap; actual time is added as I study.
+All 20 phases are part of the journey. The time values below are provisional personal planning estimates; actual time is added only after study sessions. The upstream repository currently has inconsistencies between some README and roadmap lesson-count/time summaries, so use each phase's current upstream lesson page for lesson-level estimates.
 
 | Phase | Topic | Estimated time | Time spent | Status |
 |------:|-------|---------------:|-----------:|--------|
@@ -44,18 +50,18 @@ All phases, including Phase 0 and Phase 1, are part of this journey. The estimat
 | 17 | Infrastructure & Production | 34 h | 0 h | Not started |
 | 18 | Ethics, Safety & Alignment | 31 h | 0 h | Not started |
 | 19 | Capstone Projects | 620 h | 0 h | Not started |
-| **Total** | **20 phases** | **1,170 h** | **0 h** | **Not started** |
+| **Total** | **20 phases** | **~1,170 h (provisional)** | **0 h** | **Not started** |
 
-### Status definitions
+## Status definitions
 
 - **Not started** — no study time recorded for the phase.
-- **In progress** — currently studying the phase.
-- **Complete** — finished the planned lessons or project work for the phase.
-- **Review** — revisit selected material to strengthen understanding.
+- **In progress** — actively studying the phase and recording sessions.
+- **Complete** — required lessons, exercises, review, and phase evidence have been completed.
+- **Review** — revisit selected material or practical work to strengthen understanding.
 
 ## Study journal
 
-Add one row after each study session. Include the time spent, what was covered, and the next step.
+Add one row after each study session. Record actual time, what was covered, the result, and the next step.
 
 | Date | Phase | Lesson or activity | Time | Outcome / status | Notes and next step |
 |------|-------|--------------------|-----:|------------------|---------------------|
@@ -72,8 +78,9 @@ Add one row after each study session. Include the time spent, what was covered, 
 After each lesson or study session:
 
 1. Add a dated row to the study journal.
-2. Add the time to the phase tracker and update its status.
-3. Refresh the journey overview when the current phase, lesson, total hours, or completed phase count changes.
-4. Record lesson quiz results and review items in the root `LEARNING.md` as the course tutor directs.
+2. Add the actual time to the relevant phase tracker row.
+3. Update the current phase and lesson only when the work genuinely moves forward.
+4. Record quiz results and review items in the root [LEARNING.md](../LEARNING.md) as the course tutor directs.
+5. Save code, tests, experiment outputs, and project documentation in Git so progress is supported by evidence.
 
-The phase estimates are planning values, not deadlines. Log actual study time so the journey reflects the work completed.
+The estimates are planning values, not deadlines. Log actual study time so this journal reflects the work completed.
