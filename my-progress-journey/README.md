@@ -1,10 +1,10 @@
 # My AI Engineering Journey
 
-This is the personal progress journal for my AI Engineering from Scratch study path. It records actual study time, phase status, session notes, and milestones. It is a record of work completed—not a claim that planned lessons have already been finished.
+This is the personal progress journal for my AI Engineering study path. It records actual study time, phase status, session notes, and milestones. It is a record of work completed—not a claim that planned lessons have already been finished. The locally readable topic syllabus is [AI-ENGINEERING-CURRICULUM.md](../AI-ENGINEERING-CURRICULUM.md); use it to study the coverage, then record only the work you have actually completed here.
 
 ## The complete learning roadmap
 
-The full ordered curriculum, phase outcomes, sequential milestones, lesson routine, and evidence requirements are documented in the [AI Engineering Journey roadmap](../AI-ENGINEERING-JOURNEY.md).
+The full subject coverage, organised topics, practical builds, and evidence requirements are documented in the [AI Engineering Curriculum](../AI-ENGINEERING-CURRICULUM.md). The phase order, time estimates, and milestones are in the [AI Engineering Journey roadmap](../AI-ENGINEERING-JOURNEY.md).
 
 The roadmap follows the 20 phases in the [upstream AI Engineering from Scratch curriculum](https://github.com/rohitg00/ai-engineering-from-scratch). Study the original lessons in their listed order. This journal records personal progress; the course tutor's lesson-by-lesson state remains in the root [LEARNING.md](../LEARNING.md).
 
