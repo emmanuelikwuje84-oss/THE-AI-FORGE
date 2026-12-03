@@ -4,8 +4,9 @@ The AI Forge is a personal workspace for studying AI engineering with the **AI E
 
 ## What’s here
 
+- [`AI-ENGINEERING-JOURNEY.md`](AI-ENGINEERING-JOURNEY.md) — the complete sequential 20-phase roadmap, learning outcomes, milestones, and study method.
 - [`LEARNING.md`](LEARNING.md) — curriculum placement, lesson progress, and review items used by the learning skills.
-- [`my-progress-journey/`](my-progress-journey/README.md) — a personal progress dashboard and study journal, maintained separately from this project README.
+- [`my-progress-journey/`](my-progress-journey/README.md) — personal progress dashboard and study journal with actual time, sessions, and milestones.
 - [`.agents/skills/`](.agents/skills/) — course skills for learning, finding lessons, and working through the curriculum.
 - [`skills-lock.json`](skills-lock.json) — skill installation and version information.
 
@@ -22,4 +23,4 @@ The course source and lesson material are maintained in the [AI Engineering from
 
 ## Progress and documentation
 
-Use `LEARNING.md` for the course tutor’s lesson-by-lesson state. Use [`my-progress-journey/README.md`](my-progress-journey/README.md) for the broader personal record: phase status, time spent, session notes, and milestones. Keep this root README focused on the workspace itself.
+Start with [`AI-ENGINEERING-JOURNEY.md`](AI-ENGINEERING-JOURNEY.md) to follow the full curriculum in order. Use `LEARNING.md` for the course tutor’s lesson-by-lesson state and [`my-progress-journey/README.md`](my-progress-journey/README.md) for actual phase status, time spent, session notes, and milestones. Keep this root README focused on the workspace itself.
