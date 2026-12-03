@@ -2,12 +2,12 @@
 
 > A sequential, evidence-driven roadmap for becoming an AI engineer: understand the mathematics, implement the core algorithms, build useful AI systems, evaluate them, and learn to operate them responsibly.
 
-This is the personal study roadmap for **The AI Forge**. It follows the 20-phase structure in the upstream [AI Engineering from Scratch curriculum](https://github.com/rohitg00/ai-engineering-from-scratch), rather than inventing a separate course. The upstream repository is the source of lesson material, code labs, quizzes, and project specifications. This file explains the order, progression, expected outcomes, and how to record evidence of learning.
+This is the sequential study roadmap for **The AI Forge**. The actual locally readable subject coverage is in [AI-ENGINEERING-CURRICULUM.md](AI-ENGINEERING-CURRICULUM.md): it organises the concepts, practical builds, and evidence requirements across all 20 phases. This roadmap explains the order, progression, estimated time, milestones, and completion standards. The [upstream lesson index](CURRICULUM-LESSON-INDEX.md) separately preserves the referenced lesson titles and estimates.
 
 ## How to follow the journey
 
 1. Start at Phase 0 and move forward in order. Do not mark a phase complete just because its lessons were opened.
-2. Work through the upstream lessons in their listed order. A lesson is a study session; split a long lesson across sessions if needed.
+2. Study the corresponding phase and topic sections in [AI-ENGINEERING-CURRICULUM.md](AI-ENGINEERING-CURRICULUM.md), then use the upstream lesson index to locate additional lesson references. A lesson is a study session; split a long lesson across sessions if needed.
 3. Follow the lesson loop: understand the problem and concept → implement the small version from scratch → compare with the production tool → complete the exercise/quiz → save the artifact.
 4. Keep code, tests, experiment notes, evaluation results, and project links. These are evidence of capability.
 5. Record actual study time in [My AI Engineering Journey](my-progress-journey/README.md) and lesson-level tutor state in [LEARNING.md](LEARNING.md).
