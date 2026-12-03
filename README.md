@@ -1,27 +1,34 @@
 # The AI Forge
 
-The AI Forge is a personal workspace for studying AI engineering with the **AI Engineering from Scratch** curriculum. It contains the course skill setup and the state files used to guide and resume interactive learning.
+The AI Forge is a personal workspace for studying AI engineering. It includes a locally readable curriculum, a sequential roadmap, a lesson reference index, and progress records.
 
-## What’s here
+## Start here
 
-- [`AI-ENGINEERING-JOURNEY.md`](AI-ENGINEERING-JOURNEY.md) — the complete sequential 20-phase roadmap, learning outcomes, milestones, and study method.
-- [`CURRICULUM-LESSON-INDEX.md`](CURRICULUM-LESSON-INDEX.md) — attributed upstream lesson-by-lesson index with individual time estimates and direct links to the original lessons.
-- [`LEARNING.md`](LEARNING.md) — curriculum placement, lesson progress, and review items used by the learning skills.
-- [`my-progress-journey/`](my-progress-journey/README.md) — personal progress dashboard and study journal with actual time, sessions, and milestones.
-- [`.agents/skills/`](.agents/skills/) — course skills for learning, finding lessons, and working through the curriculum.
-- [`skills-lock.json`](skills-lock.json) — skill installation and version information.
+- [**AI-ENGINEERING-CURRICULUM.md**](AI-ENGINEERING-CURRICULUM.md) — the actual subject coverage: organised topics across all 20 phases, explanations of learning purpose, practical work, and evidence requirements. Start here to see what the journey teaches.
+- [**AI-ENGINEERING-JOURNEY.md**](AI-ENGINEERING-JOURNEY.md) — the sequential roadmap, phase order, estimated time, milestones, study method, and completion standards.
+- [**CURRICULUM-LESSON-INDEX.md**](CURRICULUM-LESSON-INDEX.md) — attributed reference snapshot of upstream lesson titles and time estimates. This is an index, not the full teaching material.
+- [**LEARNING.md**](LEARNING.md) — personal placement, lesson progress, and review state used by the learning skills.
+- [**My Progress Journey**](my-progress-journey/README.md) — personal progress dashboard, study time, session notes, and milestones.
+- [Course skills](.agents/skills/) — learning, lesson discovery, and curriculum guidance tools.
+
+## Recommended reading order
+
+1. Read the [full curriculum](AI-ENGINEERING-CURRICULUM.md) to understand the topics and practical coverage.
+2. Read the [journey roadmap](AI-ENGINEERING-JOURNEY.md) to follow the phases in sequence and understand the completion gates.
+3. Use the [lesson index](CURRICULUM-LESSON-INDEX.md) to locate the upstream lesson references and their time estimates.
+4. Check [LEARNING.md](LEARNING.md) and the [progress journal](my-progress-journey/README.md) for personal progress. Planned topics are not claims of completed work.
 
 ## Using the learning skills
 
-In Codex, invoke the skill by name:
+In Codex, invoke the installed course skills by name:
 
 - `start-learning` — set up or refresh a curriculum plan.
 - `learn` — start or resume a lesson using `LEARNING.md`.
-- `course-guide <topic>` — find the lessons that cover a topic.
+- `course-guide <topic>` — find lessons covering a topic.
 - `find-your-level` — take the placement quiz.
 
-The course source and lesson material are maintained in the [AI Engineering from Scratch repository](https://github.com/rohitg00/ai-engineering-from-scratch).
+The upstream [AI Engineering from Scratch project](https://github.com/rohitg00/ai-engineering-from-scratch) is credited as the source of the referenced lesson inventory. The full curriculum guide in this repository is an original, locally readable organisation of the subject matter; it is not a verbatim mirror of every upstream lesson page.
 
-## Progress and documentation
+## Progress and accuracy
 
-Start with [`AI-ENGINEERING-JOURNEY.md`](AI-ENGINEERING-JOURNEY.md) for the learning strategy, then use [`CURRICULUM-LESSON-INDEX.md`](CURRICULUM-LESSON-INDEX.md) to follow the upstream lessons and their estimated durations in sequence. Use `LEARNING.md` for the course tutor’s lesson-by-lesson state and [`my-progress-journey/README.md`](my-progress-journey/README.md) for actual phase status, time spent, session notes, and milestones. Keep this root README focused on the workspace itself.
+The curriculum describes planned learning coverage. The progress files record what has actually been studied and verified. Do not interpret a planned topic, phase, or project as completed until its evidence exists. Upstream lesson counts and total-hour figures have been reported inconsistently, so this repository does not claim a reconciled grand total.
